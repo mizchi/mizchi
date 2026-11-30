@@ -69,18 +69,18 @@ My contributions focus on standard-library performance and correctness: SIMD / v
 
 | Repository | Description | Stars | Language | Updated |
 | --- | --- | --- | --- | --- |
-| [similarity](https://github.com/mizchi/similarity) |  | 845 | Rust | 2026-11-23 |
-| [actrun](https://github.com/mizchi/actrun) | GitHub Actions compatible local runner | 674 | MoonBit | 2026-11-23 |
-| [chezmoi-dotfiles](https://github.com/mizchi/chezmoi-dotfiles) |  | 608 | Nix | 2026-11-16 |
-| [explainer](https://github.com/mizchi/explainer) |  | 468 | HTML | 2026-11-21 |
-| [skills](https://github.com/mizchi/skills) | Agent skills by mizchi, distributed via APM | 423 | JavaScript | 2026-11-16 |
-| [mutator](https://github.com/mizchi/mutator) | Diff-driven mutation testing for Vitest (oxc instrumentation, result reuse) | 194 | TypeScript | 2026-11-23 |
-| [luna.mbt](https://github.com/mizchi/luna.mbt) | Experimental: Declarative UI Framework for Moonbit | 174 | MoonBit | 2026-11-20 |
-| [jev-lint](https://github.com/mizchi/jev-lint) | lint text in code by jev scorerer | 139 | TypeScript | 2026-11-22 |
-| [markdown.mbt](https://github.com/mizchi/markdown.mbt) | Markdown Parser for incremental update | 105 | MoonBit | 2026-11-20 |
+| [similarity](https://github.com/mizchi/similarity) |  | 848 | Rust | 2026-11-28 |
+| [actrun](https://github.com/mizchi/actrun) | GitHub Actions compatible local runner | 676 | MoonBit | 2026-11-27 |
+| [chezmoi-dotfiles](https://github.com/mizchi/chezmoi-dotfiles) |  | 608 | Nix | 2026-11-26 |
+| [explainer](https://github.com/mizchi/explainer) |  | 470 | HTML | 2026-11-29 |
+| [skills](https://github.com/mizchi/skills) | Agent skills by mizchi, distributed via APM | 425 | JavaScript | 2026-11-25 |
+| [mutator](https://github.com/mizchi/mutator) | Diff-driven mutation testing for Vitest (oxc instrumentation, result reuse) | 202 | TypeScript | 2026-11-27 |
+| [luna.mbt](https://github.com/mizchi/luna.mbt) | Experimental: Declarative UI Framework for Moonbit | 175 | MoonBit | 2026-11-29 |
+| [jev-lint](https://github.com/mizchi/jev-lint) | lint text in code by jev scorerer | 142 | TypeScript | 2026-11-29 |
+| [markdown.mbt](https://github.com/mizchi/markdown.mbt) | Markdown Parser for incremental update | 104 | MoonBit | 2026-11-24 |
 | [js.mbt](https://github.com/mizchi/js.mbt) | Moonbit Js bindings | 79 | MoonBit | 2026-11-09 |
 | [crater](https://github.com/mizchi/crater) |  | 76 | MoonBit | 2026-11-08 |
-| [jev-playground](https://github.com/mizchi/jev-playground) |  | 73 | TypeScript | 2026-10-06 |
+| [jev-playground](https://github.com/mizchi/jev-playground) |  | 74 | TypeScript | 2026-11-25 |
 | [pkfire](https://github.com/mizchi/pkfire) | Typed task runner with Bazel-style incremental caching, configured in Pkl. | 53 | MoonBit | 2026-10-03 |
 | [vibe-lang](https://github.com/mizchi/vibe-lang) |  | 49 | Shell | 2026-11-12 |
 | [chaosbringer](https://github.com/mizchi/chaosbringer) | Chaos engineering for Playwright tests | 49 | TypeScript | 2026-11-13 |
@@ -94,25 +94,25 @@ My contributions focus on standard-library performance and correctness: SIMD / v
 | [jsimd](https://github.com/mizchi/jsimd) | Prebuilt WebAssembly SIMD kernels and Wasm-resident data structures for JavaScript | 21 | TypeScript | 2026-09-24 |
 | [kagura](https://github.com/mizchi/kagura) | 2D-first game engine for MoonBit inspired by Ebiten | 20 | MoonBit | 2026-11-09 |
 | [tui.mbt](https://github.com/mizchi/tui.mbt) | Terminal UI library for MoonBit | 19 | MoonBit | 2026-10-18 |
+| [idealis](https://github.com/mizchi/idealis) | Portable verification toolkit driven by formal models, with Rust/Wasm, TypeScript and Go. | 16 | Rust | 2026-11-27 |
 | [uneffect](https://github.com/mizchi/uneffect) | Gradual effect, contract, async-safety, and temporal checking for existing TypeScript. | 15 | TypeScript | 2026-09-29 |
 | [mizchi](https://github.com/mizchi/mizchi) |  | 14 |  | 2026-11-02 |
+| [zust](https://github.com/mizchi/zust) | experimental alternative rustc | 13 | Rust | 2026-11-30 |
 | [formal-methods-playground](https://github.com/mizchi/formal-methods-playground) | Playground for comparing formal methods tools on realistic app-engineering cases | 13 | Alloy | 2026-11-17 |
+| [veriss](https://github.com/mizchi/veriss) | verified accessible style sheet and prover | 10 | JavaScript | 2026-11-28 |
 | [sqlike](https://github.com/mizchi/sqlike) | MoonBit SQLite subset and browser offline synchronization with IndexedDB and LTX | 10 | MoonBit | 2026-11-20 |
-| [zust](https://github.com/mizchi/zust) | experimental alternative rustc | 9 | Rust | 2026-11-23 |
-| [idealis](https://github.com/mizchi/idealis) | Portable verification toolkit driven by formal models, with Rust/Wasm, TypeScript and Go. | 9 | TypeScript | 2026-11-23 |
-| [veriss](https://github.com/mizchi/veriss) | verified accessible style sheet and prover | 8 | JavaScript | 2026-11-23 |
+| [pkl-mbt](https://github.com/mizchi/pkl-mbt) |  | 9 | MoonBit | 2026-09-18 |
 | [parquet](https://github.com/mizchi/parquet) | Parquet reader/writer for MoonBit. | 6 | MoonBit | 2026-09-24 |
+| [css](https://github.com/mizchi/css) | Standalone CSS parser, selector, cascade and computed-style engine for MoonBit (extracted from mizchi/crater) | 5 | MoonBit | 2026-11-25 |
 | [three-mbt](https://github.com/mizchi/three-mbt) | Typed Three.js bindings for MoonBit (mizchi/three) | 5 | MoonBit | 2026-09-13 |
 | [image-mbt](https://github.com/mizchi/image-mbt) | image codec primitives for MoonBit | 5 | MoonBit | 2026-11-10 |
 | [taraba](https://github.com/mizchi/taraba) | Small Promise-first Rust/Wasm runtime for JavaScript hosts, with std and no_std support | 5 | JavaScript | 2026-11-10 |
 | [signals.mbt](https://github.com/mizchi/signals.mbt) |  | 5 | MoonBit | 2026-10-05 |
-| [moon-pprof](https://github.com/mizchi/moon-pprof) | MoonBit profiling toolkit: pprof output for wasm-gc / wasm / js / native backends. Includes Rust crates and npm package for symbol demangling + Firefox-Profiler → pprof conversion. | 5 | Rust | 2026-09-21 |
-| [css](https://github.com/mizchi/css) | Standalone CSS parser, selector, cascade and computed-style engine for MoonBit (extracted from mizchi/crater) | 4 | MoonBit | 2026-10-19 |
 | [pixelmatch](https://github.com/mizchi/pixelmatch) | Fast pixel-level image comparison library for MoonBit/WASM | 4 | MoonBit | 2026-10-18 |
 | [process_pool.mbt](https://github.com/mizchi/process_pool.mbt) |  | 3 | MoonBit | 2026-10-05 |
 | [moonlight](https://github.com/mizchi/moonlight) |  | 3 | MoonBit | 2026-09-23 |
 | [check-arxiv-2504-17033](https://github.com/mizchi/check-arxiv-2504-17033) | 論文「Breaking the Sorting Barrier」(arXiv:2504.17033)の最短経路アルゴリズム検証実装 | 3 | Rust | 2026-09-23 |
-| [jev-lexer](https://github.com/mizchi/jev-lexer) | Language-agnostic syntax highlighter: split like gpu-lexer, classify every part with Jev, render Shiki-compatible tokens, HTML and ANSI | 3 | TypeScript | 2026-09-20 |
+| [newvcs](https://github.com/mizchi/newvcs) | A prototype version-control store that keeps Git's object ids without Git's storage, for many agents writing at once. Proof of concept, not for real use. | 2 | Rust | 2026-11-25 |
 | [ts-fuzzing](https://github.com/mizchi/ts-fuzzing) |  | 2 | TypeScript | 2026-05-28 |
 | [font](https://github.com/mizchi/font) | moonbit font rendering for ttf/otf/ttc/otc/woff/woff2 | 2 | MoonBit | 2026-08-15 |
 | [flatbuffers.mbt](https://github.com/mizchi/flatbuffers.mbt) | FlatBuffers implementation for MoonBit | 2 | MoonBit | 2026-10-25 |
@@ -121,7 +121,9 @@ My contributions focus on standard-library performance and correctness: SIMD / v
 | [starlint](https://github.com/mizchi/starlint) |  | 2 | MoonBit | 2026-10-03 |
 | [world-narrative](https://github.com/mizchi/world-narrative) |  | 2 | TypeScript | 2026-10-03 |
 | [isle](https://github.com/mizchi/isle) | A compiler-first UI language with resumable interactions, static analysis and portable Web Components. | 1 | JavaScript | 2026-11-17 |
+| [factory-playground](https://github.com/mizchi/factory-playground) |  | 1 | TypeScript | 2026-11-26 |
 | [prdt](https://github.com/mizchi/prdt) | prdt impl | 1 | MoonBit | 2026-09-25 |
+| [playground](https://github.com/mizchi/playground) |  | 1 | Rust | 2026-11-25 |
 | [x](https://github.com/mizchi/x) |  | 1 | MoonBit | 2026-11-08 |
 | [veri](https://github.com/mizchi/veri) | Formal verification foundations for MoonBit | 1 | MoonBit | 2026-11-10 |
 | [walz-lang](https://github.com/mizchi/walz-lang) | A small typed language extending WAT for Wasm GC | 1 | Rust | 2026-11-12 |
@@ -131,12 +133,13 @@ My contributions focus on standard-library performance and correctness: SIMD / v
 | [sandbox.mbt](https://github.com/mizchi/sandbox.mbt) |  | 1 | MoonBit | 2026-11-10 |
 | [codegen.mbt](https://github.com/mizchi/codegen.mbt) |  | 1 | MoonBit | 2026-10-05 |
 | [tempfile.mbt](https://github.com/mizchi/tempfile.mbt) | Temporary file and directory management for MoonBit | 1 | MoonBit | 2026-10-05 |
-| [playground](https://github.com/mizchi/playground) |  | 0 | Rust | 2026-11-15 |
-| [newvcs](https://github.com/mizchi/newvcs) | A prototype version-control store that keeps Git's object ids without Git's storage, for many agents writing at once. Proof of concept, not for real use. | 0 | Rust | 2026-11-21 |
-| [play-odin](https://github.com/mizchi/play-odin) | Odin の実践例、Wasm のサイズ・標準ライブラリ検証、JSONL ログ集計 CLI | 0 | JavaScript | 2026-11-18 |
-| [converge_audit](https://github.com/mizchi/converge_audit) | Adversarial checkpoint auditing for local-first replicated state | 0 | MoonBit | 2026-10-18 |
-| [metalic](https://github.com/mizchi/metalic) | GPU-first language frontend and Nanopass research for Apple Metal | 0 | TypeScript | 2026-11-15 |
 | [sample-webapp-2026](https://github.com/mizchi/sample-webapp-2026) | Vite + React dashboard and Hono API reference project for flaker and vrt | 0 | TypeScript | 2026-08-25 |
+| [astscan](https://github.com/mizchi/astscan) | Fast tree-sitter scanner by cypher query | 0 | Rust | 2026-11-28 |
+| [play-oxcaml](https://github.com/mizchi/play-oxcaml) | Practice repository for OCaml and OxCaml | 0 | OCaml | 2026-11-28 |
+| [zeijack](https://github.com/mizchi/zeijack) | A plugin runner and CLI for local repository checks | 0 | JavaScript | 2026-11-26 |
+| [converge_audit](https://github.com/mizchi/converge_audit) | Adversarial checkpoint auditing for local-first replicated state | 0 | MoonBit | 2026-11-25 |
+| [play-odin](https://github.com/mizchi/play-odin) | Odin の実践例、Wasm のサイズ・標準ライブラリ検証、JSONL ログ集計 CLI | 0 | JavaScript | 2026-11-18 |
+| [metalic](https://github.com/mizchi/metalic) | GPU-first language frontend and Nanopass research for Apple Metal | 0 | TypeScript | 2026-11-15 |
 | [mcp-oauth-playground](https://github.com/mizchi/mcp-oauth-playground) | MCP OAuth playground on Cloudflare Workers with Void, React, and Hono | 0 | TypeScript | 2026-11-12 |
 | [pnpm-scoped-fetch-demo](https://github.com/mizchi/pnpm-scoped-fetch-demo) | Scoped pnpm fetch and dependency cache group experiments for GitHub Actions | 0 | JavaScript | 2026-11-02 |
 | [mwac](https://github.com/mizchi/mwac) |  | 0 | MoonBit | 2026-10-18 |
@@ -151,10 +154,8 @@ My contributions focus on standard-library performance and correctness: SIMD / v
 | [jev-persona-memory](https://github.com/mizchi/jev-persona-memory) |  | 0 | TypeScript | 2026-09-26 |
 | [playground-private](https://github.com/mizchi/playground-private) |  | 0 |  | 2026-09-24 |
 | [jev-playground-moba](https://github.com/mizchi/jev-playground-moba) |  | 0 | MoonBit | 2026-09-23 |
-| [gfx-mbt](https://github.com/mizchi/gfx-mbt) |  | 0 | MoonBit | 2026-09-18 |
-| [jev-gomoku](https://github.com/mizchi/jev-gomoku) |  | 0 | MoonBit | 2026-09-30 |
 
-*Updated: 2026-11-23*
+*Updated: 2026-11-30*
 <!-- PORTFOLIO_END -->
 
 </details>
